@@ -15,7 +15,7 @@ features["annual_volatility_pct"] = returns.std() * np.sqrt(252) * 100
 features["total_return_pct"] = (prices.iloc[-1] / prices.iloc[0] - 1) * 100
 
 # max drawdown = biggest fall from a previous peak
-running_max = prices.cummax
+running_max = prices.cummax()
 drawdown = (prices - running_max) / running_max
 features["max_drawdown_pct"] = drawdown.min() * 100
 
