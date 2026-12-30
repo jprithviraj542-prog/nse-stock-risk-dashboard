@@ -49,6 +49,7 @@ Data: 28 December 2021 to 28 December 2026.
 | Portfolio | Risk of your own mix, and which stock the risk comes from |
 | Forecast tests | The results above, also for each stock |
 | Latest prices | Newest prices from Yahoo Finance |
+| Method and limits | How the numbers are made and what they cannot show |
 
 ![Portfolio page](docs/portfolio.jpg)
 
